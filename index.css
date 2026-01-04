@@ -1,0 +1,58 @@
+/* Body font */
+body {
+  font-family: Arial;
+}
+
+/* Center heading */
+#main-heading {
+  text-align: center;
+}
+
+/* Grid layout for inputs + todo list */
+.grid-container {
+  display: grid;
+
+  /* 3 columns: Todo | Date | Button */
+  grid-template-columns: 200px 150px 100px;
+
+  /* Space between columns */
+  column-gap: 10px;
+
+  /* Space between rows */
+  row-gap: 10px;
+
+  /* Center the whole grid horizontally */
+  justify-content: center;
+
+  /* Vertical alignment */
+  align-items: center;
+
+  margin-top: 10px;
+}
+
+/* Input fields styling */
+#todo-input,
+#todo-date {
+  font-size: 15px;
+  padding: 10px 5px;
+}
+
+/* Delete button */
+.btn-delete {
+  background-color: rgb(87, 4, 4);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 0px;
+  cursor: pointer;
+}
+
+/* Add button */
+.btn-todo {
+  background-color: rgb(5, 119, 19);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 0px;
+  cursor: pointer;
+}

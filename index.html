@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page title -->
+  <title>Todo App</title>
+
+  <!-- External CSS file link -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Main heading -->
+  <h1 id="main-heading">Todo App</h1>
+
+  <!-- Input section (Grid container) -->
+  <div class="grid-container">
+    
+    <!-- Todo text input -->
+    <input id="todo-input" type="text" placeholder="Enter Todo here">
+
+    <!-- Date input -->
+    <input id="todo-date" type="date">
+
+    <!-- Add button -->
+    <button class="btn-todo" onclick="addTodo();">Add</button>
+  </div>
+
+  <!-- Todo list display area -->
+  <!-- grid-container class isliye taki items grid me aaye -->
+  <div class="todo-container grid-container"></div>
+
+  <!-- External JavaScript file -->
+  <script src="todo.js"></script>
+</body>
+</html>
